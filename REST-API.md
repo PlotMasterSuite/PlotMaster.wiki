@@ -3,7 +3,7 @@
 
 ## Regions
 
-### **GET** - `/regions`
+### **GET**  `/regions`
 Gets a list of regions
 ``` json
 [
