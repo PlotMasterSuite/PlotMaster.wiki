@@ -84,7 +84,7 @@ Returns a region
 |Method|Path|Example|
 |---|---|---|
 | **GET** |`/plots`| 
-| **GET** | `/plots?start=<#>&amount=<#>`| `/plots?start=1&amount=2
+| **GET** | `/plots?start=<#>&amount=<#>`| `/plots?start=1&amount=2`
 Gets a list of plots
 
 ``` json
@@ -110,12 +110,12 @@ Gets a list of plots
 
 ***
 
-|Method|Path|  
-|---|---|  
-|**GET** |`/plot/<id>`|  `/plot/1`
-|**GET** |`/plot/<uuid>`| `/plot/b9172d6b-64b8-4f58-bf13-128eba8e603c`
-|**GET** |`/plot/<name>`|  `/plot/Double0negative`
-|**GET** |`/plot/<x,z>`| `/plot/-750,-110`
+|Method|Path|Example|
+|---|---|---|
+|**GET** |`/plot/<id>`|  `/plot/1`|
+|**GET** |`/plot/<uuid>`| `/plot/b9172d6b-64b8-4f58-bf13-128eba8e603c`|
+|**GET** |`/plot/<name>`|  `/plot/Double0negative`|
+|**GET** |`/plot/<x,z>`| `/plot/-750,-110`|
 
 Gets a plot
 
