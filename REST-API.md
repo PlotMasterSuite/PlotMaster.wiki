@@ -1,7 +1,7 @@
 
 # PlotMaster REST API
 
-# Regions
+## Regions
 
 ### **GET** - `/regions`
 Gets a list of regions
