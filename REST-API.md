@@ -3,10 +3,10 @@
 
 ## Regions
 
-|Method|Path|  
-|---|---|  
+|Method|Path|Example|  
+|---|---|---|
 |**GET** | `/regions` |   
-|**GET** | `/regions?start=<#>,amount=<#>`|  
+|**GET** | `/regions?start=<#>&amount=<#>`| `/regions?start=1&amount=2`
 
 Gets a list of regions
 ``` json
@@ -36,10 +36,10 @@ Gets a list of regions
 
 ***
 
-|Method|Path|   
-|---|---|    
-| **GET** |`/region/<id>`|  
-|**GET** |`/region/<x,z>`|
+|Method|Path|Example|    
+|---|---|---|
+| **GET** |`/region/<id>`| `/region/1`
+|**GET** |`/region/<x,z>`| `/region/-750,-100`
 Returns a region
 
 ``` json
@@ -81,10 +81,10 @@ Returns a region
 ## Plots
 
 
-|Method|Path|  
-|---|---|  
+|Method|Path|Example|
+|---|---|---|
 | **GET** |`/plots`| 
-| **GET** | `/plots?start=<#>,amount=<#>`| 
+| **GET** | `/plots?start=<#>&amount=<#>`| `/plots?start=1&amount=2
 Gets a list of plots
 
 ``` json
@@ -112,10 +112,10 @@ Gets a list of plots
 
 |Method|Path|  
 |---|---|  
-|**GET** |`/plot/<id>`|  
-|**GET** |`/plot/<uuid>`|  
-|**GET** |`/plot/<name>`|  
-|**GET** |`/plot/<x,z>`|
+|**GET** |`/plot/<id>`|  `/plot/1`
+|**GET** |`/plot/<uuid>`| `/plot/b9172d6b-64b8-4f58-bf13-128eba8e603c`
+|**GET** |`/plot/<name>`|  `/plot/Double0negative`
+|**GET** |`/plot/<x,z>`| `/plot/-750,-110`
 
 Gets a plot
 
