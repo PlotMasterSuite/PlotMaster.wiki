@@ -4,6 +4,7 @@
 ## Regions
 
 ### **GET**  `/regions`
+### **GET**  `/regions?start=<#>,amount=<#>`
 Gets a list of regions
 ``` json
 [
@@ -75,7 +76,7 @@ Returns a region
 ## Plots
 
 ### **GET** `/plots`
-
+### **GET**  `/plots?start=<#>,amount=<#>`
 Gets a list of plots
 
 ``` json
