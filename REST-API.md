@@ -3,8 +3,11 @@
 
 ## Regions
 
-### **GET**  `/regions`
-### **GET**  `/regions?start=<#>,amount=<#>`
+|Method|Path|  
+|---|---|  
+|**GET** | `/regions` |   
+|**GET** | `/regions?start=<#>,amount=<#>`|  
+
 Gets a list of regions
 ``` json
 [
@@ -33,8 +36,10 @@ Gets a list of regions
 
 ***
 
-### **GET** `/region/<id>`
-### **GET** `/region/<x,z>`
+|Method|Path|   
+|---|---|    
+| **GET** |`/region/<id>`|  
+|**GET** |`/region/<x,z>`|
 Returns a region
 
 ``` json
@@ -75,8 +80,11 @@ Returns a region
 
 ## Plots
 
-### **GET** `/plots`
-### **GET**  `/plots?start=<#>,amount=<#>`
+
+|Method|Path|  
+|---|---|  
+| **GET** |`/plots`| 
+| **GET** | `/plots?start=<#>,amount=<#>`| 
 Gets a list of plots
 
 ``` json
@@ -102,8 +110,10 @@ Gets a list of plots
 
 ***
 
-### **GET** `/plot/<id>`
-### **GET** `/plot/<x,z>`
+|Method|Path|  
+|---|---|  
+|**GET** |`/plot/<id>`|  
+|**GET** |`/plot/<x,z>`|
 
 Gets a plot
 
