@@ -101,8 +101,8 @@ Gets a list of plots
 
 ***
 
-### **GET** `/plot/<id>
-### **GET** `/plot/<x,z>
+### **GET** `/plot/<id>`
+### **GET** `/plot/<x,z>`
 
 Gets a plot
 
