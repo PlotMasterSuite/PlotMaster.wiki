@@ -113,6 +113,8 @@ Gets a list of plots
 |Method|Path|  
 |---|---|  
 |**GET** |`/plot/<id>`|  
+|**GET** |`/plot/<uuid>`|  
+|**GET** |`/plot/<name>`|  
 |**GET** |`/plot/<x,z>`|
 
 Gets a plot
