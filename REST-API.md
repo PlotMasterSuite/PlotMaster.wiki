@@ -12,21 +12,21 @@ Gets a list of regions
 ``` json
 [
   {
-    "href": "http://localhost:4567/region/1",
+    "href": "http://example.com:4567/region/1",
     "id": 1,
     "plots": [
       {
-        "href": "http://localhost:4567/plot/1",
+        "href": "http://example.com:4567/plot/1",
         "id": 1
       }
     ]
   },
   {
-    "href": "http://localhost:4567/region/2",
+    "href": "http://example.com:4567/region/2",
     "id": 2,
     "plots": [
       {
-        "href": "http://localhost:4567/plot/2",
+        "href": "http://example.com:4567/plot/2",
         "id": 2
       }
     ]
@@ -90,18 +90,18 @@ Gets a list of plots
 ``` json
 [
   {
-    "_href": "http://localhost:4567/plot/1",
+    "_href": "http://example.com:4567/plot/1",
     "id": 1,
     "region": {
-      "_href": "http://localhost:4567/region/1",
+      "_href": "http://example.com:4567/region/1",
       "id": 1
     }
   },
   {
-    "_href": "http://localhost:4567/plot/2",
+    "_href": "http://example.com:4567/plot/2",
     "id": 2,
     "region": {
-      "_href": "http://localhost:4567/region/2",
+      "_href": "http://example.com:4567/region/2",
       "id": 2
     }
   }
