@@ -130,3 +130,6 @@ As of now, only the Grid style plot system is implemented, with the Free style c
 
 `worlds[].generator` is specific to the Grid Manager and tells the world generator how to generate the base of your world. These options go from the top down, meaning everything above your top value will be air, and every block below will be set to that block until another value is reached.
 
+
+
+ 
